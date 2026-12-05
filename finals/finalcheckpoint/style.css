@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(146, 123, 102);;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    background-color: rgb(52, 75, 63);
+    color: white;
+    text-align: center;
+    padding: 30px
+}
+
+nav {
+    display: flex;
+    background-color: rgb(52, 75, 63);
+}
+
+nav a {
+    display: flex;
+    border: 2px solid black;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    justify-content: center;
+    color: white;
+    margin: 15px;
+    padding: 15px;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: rgb(132, 151,122);
+}
+
+nav a.active {
+    background-color: rgb(198, 155, 75);
+}
+
+main h2, h3 {
+    text-align: center;
+}
+
+main {
+    background-color: rgb(246, 240, 228);
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+    line-height: 1.6;
+    border-radius: 10px;
+} 
+
+.image-box {
+    text-align: center;
+    margin: 0;
+}
+
+.image-box img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.container img {
+    width: 500px;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+figcaption {
+    text-align: center;
+    font-size: small;
+}
+
+footer {
+    background-color: rgb(52, 75, 63);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.tablediv {
+    overflow-x: auto;
+    background-color: white;
+}
+
+#schedule {
+    border: 1px solid #000;
+    border-collapse: collapse;
+    border-spacing: 10px;
+}
+
+#schedule tbody th, #schedule thead th {
+    border: 1px solid #000;
+    background-color: rgb(232, 55, 161);
+    color: white;
+}
+
+#schedule tbody tr:nth-child(even) {
+    background-color: pink;
+}
+
+#schedule tbody tr td:last-child {
+    text-align: right;
+}
+
+#schedule td {
+    vertical-align: middle; 
+}
+
+caption {
+    caption-side: top;
+}
+
+@media ONLY screen AND (max-width: 600px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    footer {
+        padding: 12px;
+    }
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Guide Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Beyond The Performance</h1>
+        <h2>A Day in the Life of PCC Tour Guides</h2>
+    </header>
+    <nav>
+        <a href="homepage.html">Home</a>
+        <a href="bts.html">Behind the Preparations</a>
+        <a href="guide.html">Guiding the Ohana</a>
+        <a href="lessons.html">Challenges and Teamwork</a>
+        <a href="reflect.html">Memories and Reflections</a>
+        <a href="feedback.html" class="active">Tour Guide Feedback</a>
+    </nav>
+    <main>
+        <div id="message"></div>
+        <form action="processing.html" method="post" id="myForm">
+            <fieldset>
+                <legend>Visitor Information</legend>
+                First Name: <input type="text" name="first" id="firstName" placeholder="First Name"><br>
+                Last Name: <input type="text" name="last" id="lastName" placeholder="Lat Name"><br>
+                Email Address: <input type="email" name="email" id="email" placeholder="Enter your email" required><br>
+                Number of guests: <input type="number" name="guests" id="guests" min="1" required><br>
+                Date of Tour: <input type="date" name="tourdate" id="tourdate"><br>
+            </fieldset>
+            <fieldset>
+                <legend>Your Tour Experience</legend>
+                How would you rate your tour guide?<br>
+                <input type="radio" value="excellent">Excellent<br>
+                <input type="radio" value="good">Good<br>
+                <input type="radio" value="average">Average<br>
+                <input type="radio" value="poor">Poor<br>
+                Which village did you enjoy the most?
+                <select name="village" id="village" required>
+                    <option value="" disabled selected>Choose a village</option>
+                    <option value="Tonga">Tonga</option>
+                    <option value="Tahit">Tahiti</option>
+                    <option value="Hawaii">Hawaii</option>
+                    <option value="Fiji">Fiji</option>
+                    <option value="Aotearoa">Aotearoa</option>
+                    <option value="Samoa">Samoa</option>
+                </select><br>
+                Would you recommend this tour?<br>
+                <input type="checkbox" name="recommend" value="yes" id="recommend">
+                <label for="recommend">Yes, I would</label><br>
+                Additional Comments:
+                <textarea name="comments" id="comments" placeholder="Share your experience with us"></textarea>
+            </fieldset>
+            <input type="submit">
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2026 Elizabeth Benaia</p>
+    </footer>
+    <script src="formprocessing.js"></script>
+</body>
+</html>
