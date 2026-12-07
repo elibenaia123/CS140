@@ -62,15 +62,6 @@ main {
     border-radius: 10px;
 }
 
-.container img {
-    width: 500px;
-    height: 400px;
-    object-fit: cover;
-    display: block;
-    margin: 0 auto;
-    border-radius: 10px;
-}
-
 figcaption {
     text-align: center;
     font-size: small;
